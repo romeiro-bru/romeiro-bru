@@ -43,7 +43,7 @@
     React | Tailwind | CSS | Git | HTML | JavaScript | Jest | Vitest   
   </div>
    <div marginBottom="3rem">
-    Miro | Trello | Jira | Azure 
+    Trello | Jira | Azure 
   </div>
 
  <div align="right">
