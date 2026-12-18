@@ -46,9 +46,7 @@
     Trello | Jira | Azure 
   </div>
 
- <div align="right">
- <img  src="https://user-images.githubusercontent.com/56081906/147680402-8434cd2f-6781-4fbe-9edc-8a2be5fb2b64.png"  height="80" alt="avatar">
-</div>
+
 </div>
 
 
